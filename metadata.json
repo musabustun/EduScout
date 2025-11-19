@@ -1,0 +1,7 @@
+{
+  "name": "EduScout - Öğretmen Yerleştirme İçgörüleri",
+  "description": "Yeni öğretmenlerin okulları araştırması, yapay zeka ile yorumları analiz etmesi ve ulaşım sürelerini hesaplaması için bir platform.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
